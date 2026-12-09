@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUXORA — Premium mebellar internet do'koni">
+  <title>LUXORA | Premium Furniture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./responsive.css">
+</head>
+<body>
+
+<header class="header" id="home">
+  <div class="topbar">
+    <span>✦ LUXORA PREMIUM COLLECTION</span>
+    <span>Butun O‘zbekiston bo‘ylab yetkazib berish</span>
+  </div>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">LUX<span>ORA</span><small>FURNITURE</small></a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#collections">Kategoriyalar</a>
+      <a href="#products">Mebellar</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#contact">Bog‘lanish</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Qidiruv">⌕</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Kun/tun">☾</button>
+      <button class="icon-btn profile-btn" id="profileBtn" aria-label="Profil">♙</button>
+      <button class="cart-btn" id="cartBtn">Savatcha <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+  </nav>
+
+  <div class="search-bar" id="searchBar">
+    <input type="search" id="searchInput" placeholder="Mebel nomini qidiring...">
+    <button id="searchClose">✕</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">YANGI AVLOD INTERYERI</span>
+      <h1>Uyingizga <em>nafislik</em><br>olib kiring.</h1>
+      <p>Har bir detalda san’at, har bir mebelda qulaylik. Orzuyingizdagi interyerni LUXORA bilan yarating.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="primary-btn">Kolleksiyani ko‘rish ↗</a>
+        <a href="#about" class="secondary-btn">Biz haqimizda</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>500+</strong><span>Mahsulotlar</span></div>
+        <div><strong>15+</strong><span>Kategoriyalar</span></div>
+        <div><strong>4.9/5</strong><span>Mijozlar bahosi</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=90" alt="Zamonaviy hashamatli mehmonxona interyeri">
+      </div>
+      <div class="hero-floating">
+        <span>✦</span>
+        <div><strong>Premium Design</strong><small>Har bir uy uchun</small></div>
+      </div>
+      <div class="hero-number">01 / 03</div>
+    </div>
+    <button class="hero-arrow prev" id="heroPrev" aria-label="Oldingi">‹</button>
+    <button class="hero-arrow next" id="heroNext" aria-label="Keyingi">›</button>
+  </section>
+
+  <section class="benefits">
+    <div class="benefit"><span>✧</span><div><strong>Premium sifat</strong><small>Tanlangan materiallar</small></div></div>
+    <div class="benefit"><span>◇</span><div><strong>Bepul yetkazish</strong><small>Buyurtmalarga maxsus</small></div></div>
+    <div class="benefit"><span>↺</span><div><strong>Oson qaytarish</strong><small>Qulay xarid kafolati</small></div></div>
+    <div class="benefit"><span>♧</span><div><strong>24/7 yordam</strong><small>Doimo siz bilan</small></div></div>
+  </section>
+
+  <section class="section collections" id="collections">
+    <div class="section-heading">
+      <div><span class="eyebrow">BIZNING TANLOV</span><h2>Har bir xona uchun</h2></div>
+      <p>Uyingizning har bir burchagiga mos zamonaviy mebellar.</p>
+    </div>
+    <div class="category-grid">
+      <button class="category-card" data-category="Divanlar">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=85" alt="Divan">
+        <span>01</span><h3>Divanlar</h3><small>Kolleksiyani ko‘rish ↗</small>
+      </button>
+      <button class="category-card" data-category="Stollar">
+        <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=700&q=85" alt="Stol">
+        <span>02</span><h3>Stollar</h3><small>Kolleksiyani ko‘rish ↗</small>
+      </button>
+      <button class="category-card" data-category="Kreslolar">
+        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=700&q=85" alt="Kreslo">
+        <span>03</span><h3>Kreslolar</h3><small>Kolleksiyani ko‘rish ↗</small>
+      </button>
+      <button class="category-card" data-category="Yotoqxona">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=85" alt="Yotoqxona mebeli">
+        <span>04</span><h3>Yotoqxona</h3><small>Kolleksiyani ko‘rish ↗</small>
+      </button>
+    </div>
+  </section>
+
+  <section class="section products-section" id="products">
+    <div class="section-heading">
+      <div><span class="eyebrow">LUXORA COLLECTION</span><h2>Bizning mebellar</h2></div>
+      <p>Did va qulaylik uyg‘unlashgan maxsus kolleksiya.</p>
+    </div>
+
+    <div class="product-toolbar">
+      <div class="filter-list" id="filterList">
+        <button class="filter-btn active" data-filter="Barchasi">Barchasi</button>
+        <button class="filter-btn" data-filter="Divanlar">Divanlar</button>
+        <button class="filter-btn" data-filter="Stollar">Stollar</button>
+        <button class="filter-btn" data-filter="Kreslolar">Kreslolar</button>
+        <button class="filter-btn" data-filter="Yotoqxona">Yotoqxona</button>
+        <button class="filter-btn" data-filter="Shkaflar">Shkaflar</button>
+        <button class="filter-btn" data-filter="Oshxona">Oshxona</button>
+        <button class="filter-btn" data-filter="Boshqa">Boshqa</button>
+      </div>
+      <select id="sortSelect" aria-label="Saralash">
+        <option value="default">Saralash</option>
+        <option value="low">Narxi: arzondan</option>
+        <option value="high">Narxi: qimmatdan</option>
+        <option value="name">Nomi bo‘yicha</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty-state" id="emptyState" hidden>Hech qanday mahsulot topilmadi.</p>
+  </section>
+
+  <section class="design-banner">
+    <div class="banner-image">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Premium zamonaviy interyer">
+    </div>
+    <div class="banner-content">
+      <span class="eyebrow">LUXORA INTERIOR</span>
+      <h2>Go‘zallik — har bir detalda.</h2>
+      <p>O‘ziga xos uslub, nafis shakllar va yuqori sifat. Interyeringizni yangi bosqichga olib chiqing.</p>
+      <a href="#products" class="primary-btn">Xarid qilish ↗</a>
+    </div>
+  </section>
+
+  <section class="section about-section" id="about">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=90" alt="Zamonaviy uy interyeri">
+    </div>
+    <div class="about-content">
+      <span class="eyebrow">BIZ HAQIMIZDA</span>
+      <h2>Uyingiz uchun eng yaxshi tanlov.</h2>
+      <p>LUXORA — zamonaviy mebel, nafis dizayn va qulaylikni birlashtirgan internet-do‘kon. Biz har bir uyni yanada chiroyli qilishga intilamiz.</p>
+      <div class="about-points">
+        <div>✦ <span>Sifatli va zamonaviy mebellar</span></div>
+        <div>✦ <span>Har xil uslub va kolleksiyalar</span></div>
+        <div>✦ <span>Qulay xarid va xizmat</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <span class="eyebrow">LUXORA CLUB</span>
+    <h2>Yangiliklardan xabardor bo‘ling.</h2>
+    <p>Yangi kolleksiyalar va maxsus takliflarni birinchilardan bo‘lib bilib oling.</p>
+    <form id="newsletterForm">
+      <input type="email" id="newsletterEmail" placeholder="Email manzilingiz" required>
+      <button type="submit">Obuna bo‘lish ↗</button>
+    </form>
+    <p id="newsletterMessage" class="form-message"></p>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a href="#home" class="logo">LUX<span>ORA</span><small>FURNITURE</small></a>
+      <p>Har bir uyga nafislik, har bir xonaga qulaylik.</p>
+    </div>
+    <div><h4>Sahifalar</h4><a href="#home">Bosh sahifa</a><a href="#products">Mebellar</a><a href="#collections">Kategoriyalar</a><a href="#about">Biz haqimizda</a></div>
+    <div><h4>Aloqa</h4><a href="tel:+998916100000">+998 91 610 00 00</a><a href="tel:+998901234567">+998 90 123 45 67</a><a href="mailto:info@luxora.uz">info@luxora.uz</a></div>
+    <div><h4>Ijtimoiy tarmoqlar</h4><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a><a href="https://t.me" target="_blank" rel="noopener">Telegram ↗</a><a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 LUXORA. Barcha huquqlar himoyalangan.</span><span>Designed for beautiful living ✦</span></div>
+</footer>
+
+<!-- SAVATCHA -->
+<div class="overlay" id="cartOverlay"></div>
+<aside class="side-panel" id="cartPanel">
+  <div class="panel-header"><h2>Savatcha</h2><button class="close-btn" id="cartClose">✕</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="total-row"><span>Jami:</span><strong id="cartTotal">0 so‘m</strong></div>
+    <button class="primary-btn checkout-btn" id="checkoutBtn">Buyurtma berish ↗</button>
+  </div>
+</aside>
+
+<!-- PROFIL -->
+<div class="modal-overlay" id="profileModal">
+  <div class="modal">
+    <button class="close-btn modal-close" id="profileClose">✕</button>
+    <div class="modal-icon">♙</div>
+    <h2>Shaxsiy kabinet</h2>
+    <p>Buyurtmalaringiz uchun ma’lumotlaringizni kiriting.</p>
+    <form id="profileForm">
+      <label>Ismingiz</label>
+      <input type="text" id="userName" placeholder="Ismingizni kiriting" required>
+      <label>Telefon raqamingiz</label>
+      <input type="tel" id="userPhone" placeholder="+998 90 123 45 67" required>
+      <button class="primary-btn" type="submit">Saqlash ↗</button>
+    </form>
+    <p id="profileMessage" class="form-message"></p>
+  </div>
+</div>
+
+<!-- BUYURTMA -->
+<div class="modal-overlay" id="orderModal">
+  <div class="modal">
+    <button class="close-btn modal-close" id="orderClose">✕</button>
+    <div class="modal-icon">✦</div>
+    <h2>Buyurtmani rasmiylashtirish</h2>
+    <p>Yetkazib berish ma’lumotlarini kiriting.</p>
+    <form id="orderForm">
+      <label>Ismingiz</label>
+      <input type="text" id="orderName" required placeholder="Ismingiz">
+      <label>Telefon</label>
+      <input type="tel" id="orderPhone" required placeholder="+998">
+      <label>Manzil</label>
+      <textarea id="orderAddress" required placeholder="Yetkazib berish manzili"></textarea>
+      <button class="primary-btn" type="submit">Buyurtmani tasdiqlash ↗</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="./app.js"></script>
+</body>
+</html>
